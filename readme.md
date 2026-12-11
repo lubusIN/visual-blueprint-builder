@@ -126,4 +126,4 @@ Explore more open-source solutions we're building for the WordPress Block Editor
 
 ## License
 
-Visual Blueprint Builder is open-sourced plugin licensed under the [GPL-3.0 license](LICENSE)
+Visual Blueprint Builder is open-sourced plugin licensed under the [MIT License](LICENSE).
