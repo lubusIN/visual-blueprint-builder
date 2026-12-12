@@ -74,6 +74,21 @@ npm run serve
 > [!NOTE]
 > Refer to `package.json` for additional available npm commands.
 
+## Support
+
+This is an open-source project built and maintained by [LUBUS](https://lubus.in) in our own time alongside client work. We respond when we can, and clear, reproducible reports get the fastest answers.
+
+* **Community Help:** Have a question, hit a bug, or want to suggest a feature? [Open an issue](../../issues) or [start a discussion](../../discussions) and we’ll point you in the right direction.
+* **Commercial Support:** Need dedicated assistance, custom development, or priority support for your organization? [Book a call](https://book.lubus.in/).
+* **Sponsor:** This project stays open and free. If it saves you time or powers your work, [sponsoring on GitHub](https://github.com/sponsors/lubusIN) buys us more time to ship improvements, fix issues faster, and share more tools with the community.
+
+## Contributing
+
+Contributions are welcome!
+
+* **Guidelines:** Review our [Contributing Guidelines](https://github.com/lubusIN/.github/blob/main/CONTRIBUTING.md) before getting started.
+* **Security:** Found a vulnerability? Please follow our [Security Policy](https://github.com/lubusIN/.github/blob/main/SECURITY.md) instead of opening a public issue.
+
 ## More Block Solutions
 
 Explore more open-source solutions we're building for the WordPress Block Editor.
@@ -82,14 +97,14 @@ Explore more open-source solutions we're building for the WordPress Block Editor
    <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/blablablocks-slider-block">
-        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-slider-block/main/.github/assets/logo.svg" alt="Slider Block" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-slider-block/main/.github/assets/logo.svg" alt="Slider Block" height="50">
       </a>
       <br>
       Responsive sliders and carousels
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/blablablocks-tabs-block">
-        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-tabs-block/main/.github/assets/logo.svg" alt="Tabs Block" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-tabs-block/main/.github/assets/logo.svg" alt="Tabs Block" height="50">
       </a>
       <br>
       Responsive Tabs effortlessly.
@@ -99,14 +114,14 @@ Explore more open-source solutions we're building for the WordPress Block Editor
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/blablablocks-popup">
-        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-popup/main/.github/assets/logo.svg" alt="Popups" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-popup/main/.github/assets/logo.svg" alt="Popups" height="50">
       </a>
       <br>
       Manage dynamic popups.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lubusIN/blablablocks-formats">
-        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-formats/main/.github/assets/logo.svg" alt="Formats" height="60">
+        <img src="https://raw.githubusercontent.com/lubusIN/blablablocks-formats/main/.github/assets/logo.svg" alt="Formats" height="50">
       </a>
       <br>
         Collection of rich text formats.
